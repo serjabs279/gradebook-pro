@@ -1,0 +1,107 @@
+/* --- MODERN GLOBAL STYLESHEET --- */
+
+/* 1. FONT IMPORTS & TYPOGRAPHY */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500&display=swap');
+
+:root {
+  /* 2. MODERN COLOR PALETTE */
+  --primary-color: #4F46E5; /* A vibrant, modern indigo */
+  --primary-color-dark: #4338CA;
+  --secondary-color: #10B981; /* A complementary, energetic green */
+  --background-color: #F8F9FA; /* A very light, clean gray */
+  --font-color: #1F2937; /* A dark, readable slate gray */
+  --white-color: #FFFFFF;
+  --danger-color: #EF4444;
+  --border-color: #D1D5DB;
+
+  /* 3. REFINED SPACING & RADIUS */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --border-radius-md: 8px;
+  --border-radius-lg: 12px;
+}
+
+/* 4. GLOBAL & BODY STYLES */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif; /* Modern, readable body font */
+  color: var(--font-color);
+  background-color: var(--background-color);
+  /* 5. PREMIUM BACKGROUND TEXTURE */
+  background-image: url('data:image/svg+xml,%3Csvg width="6" height="6" viewBox="0 0 6 6" xmlns="http://www.w3.org/2000/svg"%3E%3Cg fill="%239C92AC" fill-opacity="0.1"%3E%3Cpath d="M5 0h1L0 6V5zM6 5v1H5z"/%3E%3C/g%3E%3C/svg%3E');
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Poppins', sans-serif; /* Bold, stylish heading font */
+  font-weight: 600;
+}
+
+/* 6. MODERNIZED CARD STYLES */
+.card {
+  background-color: var(--white-color);
+  border-radius: var(--border-radius-lg);
+  /* Multi-layered shadow for a soft, lifted look */
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+  transition: box-shadow 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.08);
+}
+
+/* 7. MODERNIZED BUTTON STYLES */
+.button {
+  display: inline-block;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  padding: 12px 24px;
+  border: none;
+  border-radius: var(--border-radius-md);
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  color: var(--white-color);
+  background: linear-gradient(45deg, var(--primary-color), var(--primary-color-dark));
+  box-shadow: 0 2px 8px rgba(79, 70, 229, 0.4);
+  transition: all 0.3s ease-in-out;
+}
+
+.button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.5);
+}
+
+.button:disabled {
+  background: #9CA3AF; /* A neutral gray for disabled state */
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* 8. MODERNIZED FORM STYLES */
+.form-control {
+  display: block;
+  width: 100%;
+  padding: 12px 16px;
+  font-family: 'Inter', sans-serif;
+  font-size: 1rem;
+  color: var(--font-color);
+  background-color: #F9FAFB;
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-md);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.2);
+}
